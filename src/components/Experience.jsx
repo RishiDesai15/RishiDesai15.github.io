@@ -1,6 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { Briefcase } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
 
 const Experience = () => {
   const ref = useRef(null);
@@ -123,63 +123,43 @@ const Experience = () => {
           </h2>
 
           <div className="space-y-6">
-            {experiences.map((exp, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="bg-white/5 backdrop-blur-sm rounded-xl p-6 md:p-8 border border-white/10 hover:border-purple-500/50 transition-all group"
-              >
-                <div className="flex flex-col md:flex-row gap-6">
-                  {/* Logo Column */}
-                  <div className="flex-shrink-0">
-                    <div className="w-16 h-16 rounded-xl bg-white flex items-center justify-center p-2 shadow-lg overflow-hidden group-hover:scale-105 transition-transform duration-300">
-                      {exp.logo ? (
-                        <img src={exp.logo} alt={`${exp.company} logo`} className="w-full h-full object-contain" />
-                      ) : (
-                        <Briefcase className="w-8 h-8 text-purple-400" />
-                      )}
-                    </div>
-                  </div>
+            {experiences.map((exp) => (
+              <details key={exp.company} className="group rounded-xl border border-white/10 bg-white/5 hover:border-purple-500/50">
+                <summary className="flex cursor-pointer list-none items-center gap-3 rounded-xl p-4 focus-visible:outline-purple-400 md:gap-6 md:p-6 [&::-webkit-details-marker]:hidden">
+                  <img src={exp.logo} alt="" className="h-12 w-12 shrink-0 rounded-xl bg-white object-contain p-1 md:h-16 md:w-16" />
+                  <span className="flex min-w-0 flex-1 flex-col gap-2 md:flex-row md:items-center md:justify-between">
+                    <span>
+                      <span className="block text-lg font-bold md:text-2xl">{exp.role}</span>
+                      <span className="block text-white/70">{exp.company}</span>
+                    </span>
+                    <span className="text-sm md:text-right">
+                      <span className="block font-semibold text-white/80">{exp.period}</span>
+                      <span className="block text-white/60">{exp.location}</span>
+                    </span>
+                  </span>
+                  <ChevronDown aria-hidden="true" className="h-5 w-5 shrink-0 text-purple-400 transition-transform group-open:rotate-180" />
+                </summary>
+                <div className="border-t border-white/10 p-4 md:p-6">
+                  <ul className="space-y-2 mb-4">
+                    {exp.achievements.map((achievement, i) => (
+                      <li key={i} className="flex items-start gap-2 text-white/70 text-sm leading-relaxed">
+                        <span className="text-white/40 mt-1.5 h-1.5 w-1.5 rounded-full bg-white/40 flex-shrink-0"></span>
+                        <span>{achievement}</span>
+                      </li>
+                    ))}
+                  </ul>
 
-                  {/* Content Column */}
-                  <div className="flex-grow">
-                    {/* Header Row: Title/Company & Date/Location */}
-                    <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4 gap-2 md:gap-4">
-                      <div>
-                        <h3 className="text-xl md:text-2xl font-bold text-white leading-tight">{exp.role}</h3>
-                        <p className="text-white/60 font-medium text-lg mt-1">{exp.company}</p>
-                      </div>
-                      
-                      <div className="text-left md:text-right flex flex-row md:flex-col gap-x-4 md:gap-x-0">
-                        <p className="text-white/80 font-bold whitespace-nowrap">{exp.period}</p>
-                        <p className="text-white/50 text-sm mt-0.5">{exp.location}</p>
-                      </div>
+                  {/* Skills */}
+                  {exp.skills && (
+                    <div className="mt-4 pt-4">
+                      <span className="text-sm font-bold text-white">Skills: </span>
+                      <span className="text-sm text-white/70">
+                        {exp.skills}
+                      </span>
                     </div>
-
-                    {/* Bullets */}
-                    <ul className="space-y-2 mb-4">
-                      {exp.achievements.map((achievement, i) => (
-                        <li key={i} className="flex items-start gap-2 text-white/70 text-sm leading-relaxed">
-                          <span className="text-white/40 mt-1.5 h-1.5 w-1.5 rounded-full bg-white/40 flex-shrink-0"></span>
-                          <span>{achievement}</span>
-                        </li>
-                      ))}
-                    </ul>
-                    
-                    {/* Skills */}
-                    {exp.skills && (
-                      <div className="mt-4 pt-4">
-                        <span className="text-sm font-bold text-white">Skills: </span>
-                        <span className="text-sm text-white/70">
-                          {exp.skills}
-                        </span>
-                      </div>
-                    )}
-                  </div>
+                  )}
                 </div>
-              </motion.div>
+              </details>
             ))}
           </div>
         </motion.div>

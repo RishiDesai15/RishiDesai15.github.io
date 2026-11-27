@@ -1,6 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { Code, Terminal, Layers } from 'lucide-react';
+import { Code, Terminal, Layers, Brain, Cloud } from 'lucide-react';
 
 const Skills = () => {
   const ref = useRef(null);
@@ -9,24 +9,38 @@ const Skills = () => {
   const skillCategories = [
     {
       title: "Languages",
-      skills: ["Python", "Java", "JavaScript", "TypeScript", "SQL", "HTML/CSS", "TailwindCSS", "Go", "C+", "R"],
+      skills: ["Python", "Java", "JavaScript", "TypeScript", "SQL", "HTML/CSS", "Go", "C+", "R", "VBA", "Salesforce Apex"],
       icon: Code,
       color: "from-blue-400 to-purple-500",
       bgHover: "hover:border-blue-500/50"
     },
     {
       title: "Backend & Data",
-      skills: ["GraphQL", "PostgreSQL", "MySQL", "Snowflake", "Databricks", "Apache Kafka", "Apache Spark", "Airflow", "Flink"],
+      skills: ["GraphQL", "PostgreSQL", "MySQL", "Snowflake", "Databricks", "Apache Kafka", "Apache Spark", "Airflow", "Flink", "Apache Hive", "Metabase"],
       icon: Terminal,
       color: "from-green-400 to-emerald-600",
       bgHover: "hover:border-green-500/50"
     },
     {
       title: "Frameworks & Libraries",
-      skills: ["Django", "React.js", "FastAPI", "Flask", "Node.js", "GatsbyJS", "NumPy", "Pandas", "PyTorch", "React Bootstrap", "Matplotlib", "TensorFlow"],
+      skills: ["Django", "React.js", "FastAPI", "Flask", "Node.js", "GatsbyJS", "NumPy", "Pandas", "React Bootstrap", "Matplotlib", "Tailwind CSS", "Spring", "Playwright", "Beautiful Soup", "Streamlit"],
       icon: Layers,
       color: "from-orange-400 to-yellow-500",
       bgHover: "hover:border-orange-500/50"
+    },
+    {
+      title: "AI & Machine Learning",
+      skills: ["Hugging Face Transformers", "vLLM", "PyTorch", "TensorFlow", "scikit-learn", "Claude Code", "Model Context Protocol (MCP)"],
+      icon: Brain,
+      color: "from-purple-500 to-indigo-600",
+      bgHover: "hover:border-purple-500/50"
+    },
+    {
+      title: "Cloud & DevOps",
+      skills: ["AWS S3", "AWS RDS", "AWS SQS", "CI/CD", "GitHub Actions", "GitLab", "Linux", "Docker", "Kubernetes", "Postman"],
+      icon: Cloud,
+      color: "from-blue-400 to-emerald-600",
+      bgHover: "hover:border-blue-500/50"
     }
   ];
 
@@ -43,7 +57,7 @@ const Skills = () => {
             Technical <span className="bg-gradient-to-r from-purple-500 to-green-400 bg-clip-text text-transparent">Skills</span>
           </h2>
           <p className="text-white/60 text-center mb-16 max-w-2xl mx-auto">
-            A comprehensive toolkit for building robust data solutions
+            Tools I use to build AI applications, data pipelines, and web services
           </p>
 
           <div className="flex flex-col gap-8">

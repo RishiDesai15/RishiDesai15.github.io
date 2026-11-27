@@ -57,7 +57,7 @@ const About = () => {
             duration: 0.8,
             delay: 0.4
           }} className="space-y-6">
-              <p className="text-white/80 text-lg leading-relaxed">I attend the University of Waterloo, majoring in Computational Mathematics with a minor in Computer Science. My interests lie in data engineering, software development, web development, data analysis, and UI/UX design.</p>
+              <p className="text-white/80 text-lg leading-relaxed">I studied Computational Mathematics and Computer Science at the University of Waterloo. My interests lie in AI engineering, software development, data engineering, and web development.</p>
               
               <p className="text-white/80 text-lg leading-relaxed">I'm a passionate Software Engineer with a keen eye for building robust software solutions and scalable applications. My expertise lies in designing efficient architectures, optimizing performance, and leveraging cutting-edge technologies to solve complex development challenges.</p>
               
