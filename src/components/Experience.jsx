@@ -8,6 +8,21 @@ const Experience = () => {
 
   const experiences = [
     {
+      company: "Nue AI",
+      logo: new URL("../../Pics/nue_io_logo.jpg", import.meta.url).href,
+      role: "Software Engineer",
+      period: "Jun 2026",
+      location: "San Mateo, CA",
+      achievements: [
+        "Diagnosed and resolved a Java/Spring backend synchronization defect between Salesforce and PostgreSQL, developing SQL detection queries identifying affected subscriptions across AI tenants, and shipping a permanent fix validated by 9,840 automated tests and Playwright regression coverage.",
+        "Built reusable Claude Code AI agent skills integrating MCP, SQL, Jira, and GitLab to automate production incident triage, database investigations, reversible SQL repair generation, non-production validation, and merge request creation, streamlining Git-based engineering workflows and accelerating development and testing by 90%.",
+        "Engineered core revenue platform improvements using TypeScript and Salesforce Apex, fixing subscription pricing logic, extending stale-version protections, and strengthening approval workflows to prevent duplicate approvals and ensure transactional correctness across Salesforce and Nue Platform.",
+        "Owned high-priority production escalations for enterprise and AI-native SaaS customers, collaborating with RevOps, finance, and engineering teams to diagnose quoting, subscription, and billing issues and deliver root-cause fixes across a multi-tenant Quote-to-Cash platform.",
+        "Developed AI-powered QA automation and Playwright E2E test suites that generate regression tests from Jira tickets and code changes, validate backend fixes in ephemeral environments, and strengthen CI/CD reliability through isolated test data, deterministic assertions, and automated verification across complex revenue lifecycle workflows."
+      ],
+      skills: "Java, Spring, Salesforce Apex, PostgreSQL, SQL, TypeScript, Claude Code, MCP, Jira, GitLab, Playwright"
+    },
+    {
       company: "Intact",
       logo: new URL("../../Pics/i.png", import.meta.url).href,
       role: "Software Engineer",
