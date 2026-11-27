@@ -101,6 +101,17 @@ const Projects = () => {
           </p>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <ProjectCard
+              title="Aura App"
+              description="Describe how you feel and Aura turns your words into a personalized reading with a color palette and soundscape. Save past readings to revisit how your mood has changed."
+              tech={["React", "Node.js", "Express", "Claude AI"]}
+              github="https://github.com/RishiDesai15/aura-app"
+              gradient="from-purple-500 to-indigo-600"
+              delay={0}
+            >
+              <img className={imageClasses} alt="Aura App mood entry screen with a glowing purple orb" src="/Pics/aura-app.png" />
+            </ProjectCard>
+
             {/* Reddit Data Engineer Pipeline */}
             <ProjectCard
               title="Reddit Data Engineer Pipeline"

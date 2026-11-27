@@ -41,7 +41,7 @@ const About = () => {
             delay: 0.2
           }} className="relative group">
               <div className="absolute inset-0 bg-gradient-to-r from-purple-500 to-green-400 rounded-2xl blur-xl opacity-30 group-hover:opacity-50 transition-opacity duration-300"></div>
-              <img alt="Rishi Desai - Software Engineer portrait" className="relative rounded-2xl w-full h-auto shadow-2xl transform group-hover:scale-[1.02] transition-transform duration-300" src="https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/658580b5504764c237dc0d4898868c1f.jpg" />
+              <img alt="Rishi Desai - Software Engineer portrait" className="relative rounded-2xl w-full h-auto shadow-2xl transform group-hover:scale-[1.02] transition-transform duration-300" src="/Pics/rishi-portrait.png" />
             </motion.div>
             
             <motion.div initial={{
