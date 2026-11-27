@@ -9,7 +9,7 @@ const Education = () => {
   const educationData = [
     {
       institution: "University of Waterloo",
-      logo: "https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/7196f1deff1b1ad6e9d7276a64c3445d.png",
+      logo: new URL("../../Pics/uw.png", import.meta.url).href,
       degree: "Bachelor of Mathematics in Computational Mathematics and Computer Science",
       period: "2021 - 2026",
       location: "Waterloo, ON",
@@ -17,7 +17,7 @@ const Education = () => {
     },
     {
       institution: "Udemy",
-      logo: "https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/c36920143ceb588f7becfe8db2dc8918.png",
+      logo: new URL("../../Pics/u.png", import.meta.url).href,
       degree: "Complete Machine Learning & Data Science Bootcamp",
       period: "May 2023 - Jul 2023",
       achievements: [

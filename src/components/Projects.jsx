@@ -113,7 +113,7 @@ const Projects = () => {
               <img
                 className={imageClasses}
                 alt="Reddit Data Engineer Pipeline Architecture"
-                src="https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/4810bc263eb08f12fe4a433dd0ff6fce.png"
+                src={new URL("../../Pics/RDEP.png", import.meta.url).href}
               />
             </ProjectCard>
 
@@ -129,7 +129,7 @@ const Projects = () => {
               <img
                 className={imageClasses}
                 alt="Neural Network Visualization"
-                src="https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/fn-CrzOm.jpg"
+                src={new URL("../../Pics/fn.jpg", import.meta.url).href}
               />
             </ProjectCard>
 
@@ -143,7 +143,7 @@ const Projects = () => {
               delay={0.2}
             >
               <img
-                src="https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/smi-Uz9Y9.jpg"
+                src={new URL("../../Pics/SMI.jpg", import.meta.url).href}
                 alt="Staff Management Integration"
                 className={imageClasses}
               />
@@ -159,7 +159,7 @@ const Projects = () => {
               delay={0.3}
             >
               <img
-                src="https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/appointment-scheduling-all-DvqQI.png"
+                src={new URL("../../Pics/ACT.png", import.meta.url).href}
                 alt="Appointment Configuration Tool"
                 className={imageClasses}
               />
@@ -175,7 +175,7 @@ const Projects = () => {
               delay={0.4}
             >
                <img
-                 src="https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/ss-sREX3.png"
+                 src={new URL("../../Pics/ss.png", import.meta.url).href}
                  alt="Spotify Song Searcher"
                  className={imageClasses}
                />
@@ -191,7 +191,7 @@ const Projects = () => {
               delay={0.5}
             >
               <img
-                src="https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/5707d11cdb8f87aae74635a73f1e54c5.png"
+                src={new URL("../../Pics/ttt.png", import.meta.url).href}
                 alt="Tic Tac Toe Bot"
                 className={imageClasses}
               />
@@ -207,7 +207,7 @@ const Projects = () => {
               delay={0.6}
             >
               <img
-                src="https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/gd-etJHj.jpg"
+                src={new URL("../../Pics/GD.jpg", import.meta.url).href}
                 alt="Game Dev"
                 className={imageClasses}
               />

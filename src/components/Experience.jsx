@@ -9,7 +9,7 @@ const Experience = () => {
   const experiences = [
     {
       company: "Intact",
-      logo: "https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/daf790a1baa126ef8562e9e55e11a75e.png",
+      logo: new URL("../../Pics/i.png", import.meta.url).href,
       role: "Software Engineer",
       period: "Apr 2025 - Dec 2025",
       location: "Toronto, ON",
@@ -23,7 +23,7 @@ const Experience = () => {
     },
     {
       company: "MedMe Health",
-      logo: "https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/163d94613fbf6c656c3fe4f6701492ca.jpg",
+      logo: new URL("../../Pics/mmh.jpg", import.meta.url).href,
       role: "Software Engineer",
       period: "Aug 2024 - Dec 2024",
       location: "Toronto, ON",
@@ -37,7 +37,7 @@ const Experience = () => {
     },
     {
       company: "Health Canada",
-      logo: "https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/c16a39dd0e5de4db88313b43496fe85b.jpg",
+      logo: new URL("../../Pics/hc.jpg", import.meta.url).href,
       role: "Software Engineer",
       period: "Jan 2024 - Apr 2024",
       location: "Toronto, ON",
@@ -53,7 +53,7 @@ const Experience = () => {
     },
     {
       company: "Software for Love",
-      logo: "https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/5aa9f2819fa10b3fadd4b646e8a29e19.jpg",
+      logo: new URL("../../Pics/sof.jpg", import.meta.url).href,
       role: "Software Engineer",
       period: "May 2023 - Aug 2023",
       location: "Markham, ON",
@@ -67,7 +67,7 @@ const Experience = () => {
     },
     {
       company: "Mobalytics",
-      logo: "https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/1d214c5d1a21c60e8308f01183cca84d.jpg",
+      logo: new URL("../../Pics/m.jpg", import.meta.url).href,
       role: "Engineer",
       period: "May 2023 - Jul 2023",
       location: "New York, NY",
@@ -80,7 +80,7 @@ const Experience = () => {
     },
     {
       company: "UWAFT",
-      logo: "https://horizons-cdn.hostinger.com/7a5ff1ea-2df9-4130-8f35-e960a9420c3c/c6bbb79d9cf94a1fc76dd8f335d39b4a.jpg",
+      logo: new URL("../../Pics/uw.jpg", import.meta.url).href,
       role: "Software Engineer",
       period: "Sep 2022 - Feb 2023",
       location: "Waterloo, ON",
