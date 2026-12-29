@@ -1,12 +1,11 @@
 import React, { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { Code, Terminal, Layers, Brain, Cloud } from 'lucide-react';
+import names from "../skillLogos.json";
+import { Infinity as Cycle, Code, Terminal, Layers, Brain, Cloud } from 'lucide-react';
 
-const Skills = () => {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
+const logos = import.meta.glob('../logos/*.svg', { eager: true, import: 'default' });
 
-  const skillCategories = [
+export const skillCategories = [
     {
       title: "Languages",
       skills: ["Python", "Java", "JavaScript", "TypeScript", "SQL", "HTML/CSS", "Go", "C+", "R", "VBA", "Salesforce Apex"],
@@ -25,8 +24,8 @@ const Skills = () => {
       title: "Frameworks & Libraries",
       skills: ["Django", "React.js", "FastAPI", "Flask", "Node.js", "GatsbyJS", "NumPy", "Pandas", "React Bootstrap", "Matplotlib", "Tailwind CSS", "Spring", "Playwright", "Beautiful Soup", "Streamlit"],
       icon: Layers,
-      color: "from-orange-400 to-yellow-500",
-      bgHover: "hover:border-orange-500/50"
+      color: "from-violet-400 to-purple-600",
+      bgHover: "hover:border-purple-500/50"
     },
     {
       title: "AI & Machine Learning",
@@ -43,6 +42,9 @@ const Skills = () => {
       bgHover: "hover:border-blue-500/50"
     }
   ];
+const Skills = () => {
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
     <section id="skills" className="py-24 px-6 relative bg-white/[0.02]">
@@ -72,20 +74,23 @@ const Skills = () => {
               >
                 <div className={`absolute inset-0 bg-gradient-to-r ${category.color} opacity-0 group-hover:opacity-10 blur-xl transition-opacity duration-300 rounded-2xl`}></div>
                 
-                <div className={`relative bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-white/10 ${category.bgHover} transition-all h-full`}>
+                <div className={`relative bg-white/5 backdrop-blur-sm rounded-2xl p-4 md:p-8 border border-white/10 ${category.bgHover} transition-all h-full`}>
                   <div className="flex items-center gap-4 mb-6">
                     <div className={`w-12 h-12 rounded-xl bg-gradient-to-r ${category.color} flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
                       <category.icon className="w-6 h-6 text-white" />
                     </div>
-                    <h3 className="text-2xl font-bold">{category.title}</h3>
+                    <h3 className="text-xl md:text-2xl font-bold">{category.title}</h3>
                   </div>
                   
                   <div className="flex flex-wrap gap-3">
                     {category.skills.map((skill) => (
                       <span
                         key={skill}
-                        className={`px-4 py-2 bg-white/5 rounded-lg text-sm font-medium text-white/80 border border-white/10 hover:bg-white/10 transition-all`}
+                        className={`inline-flex items-center gap-2 px-3 py-2 bg-white/5 rounded-lg text-sm font-medium text-white/80 border border-white/10 hover:bg-white/10 transition-all`}
                       >
+                        {skill === 'CI/CD' ? <Cycle size={21} /> : (
+                          <img className="skill-logo" loading="lazy" width="21" height="21" alt="" src={logos[`../logos/${names[skill]}.svg`]} />
+                        )}
                         {skill}
                       </span>
                     ))}

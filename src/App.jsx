@@ -1,5 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
+import Assistant from './components/Assistant';
+import { MotionConfig } from 'framer-motion';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import About from '@/components/About';
@@ -12,10 +14,10 @@ import { Toaster } from '@/components/ui/toaster';
 
 function App() {
   return (
-    <>
+    <MotionConfig reducedMotion="user">
       <Helmet>
         <title>Rishi Desai - Software Engineer</title>
-        <meta name="description" content="Rishi Desai's portfolio - Data Engineer specializing in data pipelines, analytics, and cloud infrastructure. Explore my projects and experience." />
+        <meta name="description" content="Rishi Desai's portfolio - Software Engineer building AI tools, web applications and data pipelines. Explore my projects and experience." />
       </Helmet>
       <div className="min-h-screen bg-black text-white">
         <Header />
@@ -28,9 +30,10 @@ function App() {
           <Projects />
           <Contact />
         </main>
+        <Assistant />
         <Toaster />
       </div>
-    </>
+    </MotionConfig>
   );
 }
 

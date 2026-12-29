@@ -1,0 +1,138 @@
+[
+  {
+    "title": "Aura App",
+    "description": "Describe how you feel and Aura turns your words into a personalized reading with a color palette and soundscape. Save past readings to revisit how your mood has changed.",
+    "github": "https://github.com/RishiDesai15/aura-app",
+    "alt": "Aura App mood entry screen with a glowing purple orb",
+    "image": "/Pics/aura-app.png",
+    "tech": [
+      "React",
+      "Node.js",
+      "Express",
+      "Claude AI"
+    ],
+    "categories": [
+      "AI",
+      "Web"
+    ],
+    "demo": "https://rishidesai15.github.io/aura-app/"
+  },
+  {
+    "title": "Reddit Data Engineer Pipeline",
+    "description": "An end-to-end ETL data pipeline that extracts data from Reddit using its API, orchestrates workflows with Apache Airflow, and processes data using AWS services including S3, Glue, Athena, and Redshift.",
+    "github": "https://github.com/RishiDesai15/Reddit-DataEng-Pipeline",
+    "alt": "Reddit Data Engineer Pipeline Architecture",
+    "image": "/Pics/RDEP.png",
+    "tech": [
+      "Python",
+      "Apache Airflow",
+      "AWS S3",
+      "AWS Glue",
+      "AWS Athena",
+      "Redshift",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "categories": [
+      "Data"
+    ]
+  },
+  {
+    "title": "Fake News Detection Neural Network",
+    "description": "Developed end-to-end pipeline training Bi-LSTM and 1D-CNN models on the Kaggle Fake News dataset (headlines + full text), automating hyperparameter tuning with Talos to reach 95% accuracy",
+    "github": "https://github.com/RishiDesai15/Fake-News-NN",
+    "alt": "Neural Network Visualization",
+    "image": "/Pics/fn.jpg",
+    "tech": [
+      "Python",
+      "Pytorch",
+      "Talos",
+      "Flask",
+      "Numpy",
+      "Pandas"
+    ],
+    "categories": [
+      "AI",
+      "Data"
+    ]
+  },
+  {
+    "title": "Staff Management Integration",
+    "description": "Engineered responsive and interactive UI components, optimized user experience, implemented modular code architecture with Replit to build a better managing platform for pharmacists.",
+    "github": "https://github.com/RishiDesai15/Staff-Management",
+    "alt": "Staff Management Integration",
+    "image": "/Pics/SMI.jpg",
+    "tech": [
+      "Replit",
+      "React",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "Git"
+    ],
+    "categories": [
+      "Web"
+    ]
+  },
+  {
+    "title": "Appointment Configuration Tool",
+    "description": "Built a JSON comparison tool Python script using DeepDiff to analyze differences between two JSON structures, highlighting changes with custom rules.",
+    "github": "https://github.com/RishiDesai15/Appointment-Configuration-Tool",
+    "alt": "Appointment Configuration Tool",
+    "image": "/Pics/ACT.png",
+    "tech": [
+      "Python",
+      "Windmill",
+      "DeepDiff"
+    ],
+    "categories": [
+      "Data"
+    ]
+  },
+  {
+    "title": "Spotify Song Searcher",
+    "description": "Used React-bootstrap to create a basic front-end that handles incoming song, album, and artist data. Implemented search functionality using Spotify API.",
+    "github": "https://github.com/RishiDesai15/Spotify-Song-Searcher",
+    "alt": "Spotify Song Searcher",
+    "image": "/Pics/ss.png",
+    "tech": [
+      "React",
+      "Spotify API",
+      "JavaScript",
+      "CSS"
+    ],
+    "categories": [
+      "Web"
+    ]
+  },
+  {
+    "title": "Tic Tac Toe Bot",
+    "description": "Developed an automatic bot for Tic-Tac-Toe using Python that would compete against you.",
+    "github": "https://github.com/RishiDesai15/Tic-Tac-Toe",
+    "alt": "Tic Tac Toe Bot",
+    "image": "/Pics/ttt.png",
+    "tech": [
+      "Python",
+      "VS Code"
+    ],
+    "categories": [
+      "Games"
+    ]
+  },
+  {
+    "title": "Game Dev",
+    "description": "Constructed two 2D games, Tetris and Asteroids with implemented add-ons and power-ups to increase user experience.",
+    "github": "https://github.com/RishiDesai15/Asteroids.java",
+    "alt": "Game Dev",
+    "image": "/Pics/GD.jpg",
+    "tech": [
+      "Java",
+      "Python",
+      "PyCharm",
+      "NumPy"
+    ],
+    "categories": [
+      "Games"
+    ]
+  }
+]

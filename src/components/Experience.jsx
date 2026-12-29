@@ -2,11 +2,7 @@ import React, { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 
-const Experience = () => {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
-
-  const experiences = [
+export const experiences = [
     {
       company: "Nue AI",
       logo: new URL("../../Pics/nue_io_logo.jpg", import.meta.url).href,
@@ -108,6 +104,9 @@ const Experience = () => {
       skills: "Python, React, HTML"
     }
   ];
+const Experience = () => {
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
     <section id="experience" className="py-24 px-6 relative">
@@ -122,9 +121,9 @@ const Experience = () => {
             Work <span className="bg-gradient-to-r from-purple-500 to-green-400 bg-clip-text text-transparent">Experience</span>
           </h2>
 
-          <div className="space-y-6">
+          <div className="timeline space-y-5">
             {experiences.map((exp) => (
-              <details key={exp.company} className="group rounded-xl border border-white/10 bg-white/5 hover:border-purple-500/50">
+              <details key={exp.company} className="timeline-role group rounded-xl border border-white/10 bg-white/5 hover:border-purple-500/50">
                 <summary className="flex cursor-pointer list-none items-center gap-3 rounded-xl p-4 focus-visible:outline-purple-400 md:gap-6 md:p-6 [&::-webkit-details-marker]:hidden">
                   <img src={exp.logo} alt="" className="h-12 w-12 shrink-0 rounded-xl bg-white object-contain p-1 md:h-16 md:w-16" />
                   <span className="flex min-w-0 flex-1 flex-col gap-2 md:flex-row md:items-center md:justify-between">
