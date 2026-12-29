@@ -14,7 +14,7 @@ function App() {
   return (
     <>
       <Helmet>
-        <title>Rishi Desai - Data Engineer | Portfolio</title>
+        <title>Rishi Desai - Software Engineer</title>
         <meta name="description" content="Rishi Desai's portfolio - Data Engineer specializing in data pipelines, analytics, and cloud infrastructure. Explore my projects and experience." />
       </Helmet>
       <div className="min-h-screen bg-black text-white">
