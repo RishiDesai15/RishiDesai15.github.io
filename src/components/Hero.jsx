@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { ArrowDown, ArrowDownRight, FileText } from 'lucide-react';
 
-function Aurora() {
+export function Aurora({ ambient = false }) {
   const canvas = useRef(null);
   useEffect(() => {
     const node = canvas.current;
@@ -12,7 +12,7 @@ function Aurora() {
       if (!motion.matches && visible) frame = requestAnimationFrame(draw);
       if (time - last < 32) return;
       last = time;
-      const t = motion.matches ? 0 : time / 2700;
+      const t = motion.matches ? 0 : time / (ambient ? 5200 : 2700);
       offset += (pointer - offset) * .045;
       ctx.clearRect(0, 0, width, height);
       ctx.globalCompositeOperation = 'lighter';
@@ -24,7 +24,8 @@ function Aurora() {
           for (let x = -5; x < width + 6; x += 5) {
             const u = band ? 1 - x / width : x / width;
             const wave = Math.sin(5 * u + t + f * 1.6 + band) * .054;
-            const y = .54 + .39 * u + wave + f * (.27 + .12 * Math.cos(7 * u - t)) + offset * (.5 - u) * .12;
+            const baseline = ambient ? .18 + .58 * u : .54 + .39 * u;
+            const y = baseline + wave + f * (.27 + .12 * Math.cos(7 * u - t)) + offset * (.5 - u) * .12;
             ctx.lineTo(x, y * height);
           }
           ctx.lineWidth = line % 5 ? 1 : 2;
@@ -57,7 +58,7 @@ function Aurora() {
       window.removeEventListener('pointermove', move);
       motion.removeEventListener('change', restart);
     };
-  }, []);
+  }, [ambient]);
   return <canvas ref={canvas} aria-hidden="true" />;
 }
 

@@ -3,7 +3,7 @@ import { Helmet } from 'react-helmet';
 import Assistant from './components/Assistant';
 import { MotionConfig } from 'framer-motion';
 import Header from '@/components/Header';
-import Hero from '@/components/Hero';
+import Hero, { Aurora } from '@/components/Hero';
 import About from '@/components/About';
 import Education from '@/components/Education';
 import Skills from '@/components/Skills';
@@ -23,12 +23,17 @@ function App() {
         <Header />
         <main>
           <Hero />
-          <About />
-          <Education />
-          <Skills />
-          <Experience />
-          <Projects />
-          <Contact />
+          <div className="portfolio-sections">
+            <div className="section-aurora" aria-hidden="true">
+              <Aurora ambient />
+            </div>
+            <About />
+            <Education />
+            <Skills />
+            <Experience />
+            <Projects />
+            <Contact />
+          </div>
         </main>
         <Assistant />
         <Toaster />
